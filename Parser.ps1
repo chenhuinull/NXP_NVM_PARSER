@@ -140,7 +140,7 @@ Write-Host "  $($groupsByEntryId.Count) 个条目"
 Write-Host "[7/7] 生成报告..." -ForegroundColor Cyan
 $reportBuilder=New-Object System.Text.StringBuilder
 function AppendReportLine($text){[void]$reportBuilder.AppendLine($text)}
-AppendReportLine "# NXP NVM Flash 分析报告"; AppendReportLine ""
+AppendReportLine "# NXP NVM FLASH 分析报告"; AppendReportLine ""
 AppendReportLine "**文件**: $(Split-Path $HexFile -Leaf)"
 AppendReportLine "**NVM区域**: 0x$($NvmStart.ToString('X5')) - 0x$($NvmEnd.ToString('X5'))"
 AppendReportLine "**日期**: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"; AppendReportLine ""
